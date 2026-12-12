@@ -12,7 +12,7 @@ use App\Models\EventRegistration;
 use App\Models\EventCategory;
 use App\Models\Event;
 use App\Models\User;
-use Auth;
+use Illuminate\Support\Facades\Auth;
 
 class DashboardController extends Controller
 {
@@ -23,7 +23,6 @@ class DashboardController extends Controller
      */
     public function index()
     {
-
         $pending_documents = Document::where('status', 'pending')
             ->where('uploaded_by', Auth::user()->id)
             ->get();

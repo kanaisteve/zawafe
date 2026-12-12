@@ -2,14 +2,14 @@
 
 namespace App\Services;
 
-use DB;
-use Auth;
 use App\Models\User;
 use App\Models\Role;
 use App\Models\Profile;
 use App\Mail\Welcome;
 use App\Services\ImageService;
 use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Carbon;
 

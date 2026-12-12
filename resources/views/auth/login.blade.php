@@ -16,6 +16,7 @@
                                 </span>
                             </div>
                         </div>
+                        
                         <!-- Form -->
                         <form  method="POST" action="{{ route('login') }}" class="needs-validation" novalidate>
                             @csrf
@@ -28,6 +29,7 @@
                                     <div class="invalid-feedback">{{ $message }}</div>
                                 @enderror
                             </div>
+
                             <!-- Password -->
                             <div class="mb-3">
                                 <label for="password" class="form-label">Password</label>
@@ -36,6 +38,7 @@
                                     <div class="invalid-feedback">{{ $message }}</div>
                                 @enderror
                             </div>
+
                             <!-- Checkbox -->
                             <div class="d-lg-flex justify-content-between align-items-center mb-4">
                                 <div class="form-check">
@@ -48,8 +51,8 @@
                                         <a href="{{ route('password.request') }}">Forgot your password?</a>
                                     </div>
                                 @endif
-                                
                             </div>
+
                             <div>
                                 <!-- Button -->
                                 <div class="d-grid">

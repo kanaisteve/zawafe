@@ -111,7 +111,6 @@
                                         <div class="col-lg-4 col-md-6 col-12">
                                             <!-- Card -->
                                             <div class="card card-hover mb-4">
-                                              
                                                 <a href="{{ route('event.single', $event->slug) }}">
                                                     <img src="{{  (!empty($event->image)) ? asset($event->image) : asset('uploads/avatar.png') }}" 
                                                         alt="event" 

@@ -17,8 +17,11 @@
                                 </span>
                             </div>
                         </div>
+
                         <!-- Form -->
-                        <form class="needs-validation row" novalidate>
+                        <form  method="POST" action="{{ route('register') }}" class="needs-validation" novalidate>
+                            @csrf
+
                             <!-- First Name -->
                             <div class="col-md-6 mb-3">
                                 <label for="username" class="form-label">First Name</label>
